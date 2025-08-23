@@ -35,6 +35,8 @@ G20, 국회, 국립국악원예약당, 국내 아이폰 최초 출신 축하 공
 
 [중기청, '2010 1인 창조기업 성공포럼' 개최 디지노리 대통령 직속 미래기획 위원장 표창(연합뉴스)](https://www.yna.co.kr/view/RPR20101102032900353)
 
+[중기청, 1인 창조기업 성공포럼 개최(전자신문)](https://m.etnews.com/201011030090)
+
 [스마트폰으로 우리 가락을! 세계 최초 스마트폰 사물놀이 개발(KBS)](https://news.kbs.co.kr/news/view.do?ncd=2143945)
 
 [‘나만의 콘텐츠’가 1인기업 성공 열쇠(한겨레)](https://www.hani.co.kr/arti/economy/working/446977.html)
@@ -49,3 +51,7 @@ G20, 국회, 국립국악원예약당, 국내 아이폰 최초 출신 축하 공
 최근 후두암 환자들이 목소리를 재생할 수 있는 
 스마트폰 애플리케이션(앱·응용프로그램)을 개발했다.
 ```
+
+# ETC
+[안동을 홍보하는 세계최초 공보공연의 탄생!(경북북부권문화정보센터)](https://www.cultureline.kr/home/contents/focus/sub1_view.asp?bseq=1&mode=view&cat=&aseq=5371&page=1&sk=&sv=)
+[디지노리 국가브랜드위 - 외국인 유학생 4명에게 단 10분만에 사물놀이를 가능하게 하는 사물놀이앱](https://www.youtube.com/watch?v=lNefvvC5WZo)
