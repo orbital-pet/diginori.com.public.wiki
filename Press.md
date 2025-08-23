@@ -2,6 +2,12 @@
 
 [융합형 창업 교육 성과 국내 최대 데이터컨퍼런스 데이터야놀자(동아사이언스)](https://m.dongascience.com/news.php?idx=20073)
 
+[데이터 사용자들의 축제, '데이터야놀자' 10월 개최(블로터)](https://www.bloter.net/news/articleView.html?idxno=25690)
+
+[빅데이터 분야 오픈소스 개발자 축제, '데이터야놀자' 개최(블로터)](https://www.bloter.net/news/articleView.html?idxno=23704)
+
+[개발자가 알려주는 'AI 연구가 괴로운 순간' 7가지(블로터)](https://www.bloter.net/news/articleView.html?idxno=25785)
+
 [중기청, '2010 1인 창조기업 성공포럼' 개최 디지노리 대통령 직속 미래기획 위원장 표창(연합뉴스)](https://www.yna.co.kr/view/RPR20101102032900353)
 
 [스마트폰으로 우리 가락을! 세계 최초 스마트폰 사물놀이 개발(KBS)](https://news.kbs.co.kr/news/view.do?ncd=2143945)
