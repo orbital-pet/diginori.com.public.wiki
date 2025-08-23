@@ -17,3 +17,7 @@
 [스마트폰으로 사물놀이 ‘얼쑤’ (한겨레)](https://www.hani.co.kr/arti/economy/working/459626.html)
 
 [후두암 환자에게 목소리를 찾아드립니다(조선일보)](https://www.chosun.com/site/data/html_dir/2010/09/28/2010092801552.html)
+
+----
+
+[🏠🔙 디지노리 홈페이지로 돌아가기](https://diginori.com]
