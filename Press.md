@@ -1,3 +1,5 @@
+# 디지노리 언론보도
+
 [데이터야놀자 10주년, 12월 제주에서 ‘노안콘’ 개최 그 첫번째는 과천에서 (바이라인 네트워크)](https://byline.network/2025/08/0821-4/)
 
 [융합형 창업 교육 성과 국내 최대 데이터컨퍼런스 데이터야놀자(동아사이언스)](https://m.dongascience.com/news.php?idx=20073)
@@ -17,7 +19,3 @@
 [스마트폰으로 사물놀이 ‘얼쑤’ (한겨레)](https://www.hani.co.kr/arti/economy/working/459626.html)
 
 [후두암 환자에게 목소리를 찾아드립니다(조선일보)](https://www.chosun.com/site/data/html_dir/2010/09/28/2010092801552.html)
-
-----
-
-[🏠🔙 디지노리 홈페이지로 돌아가기](https://diginori.com]
