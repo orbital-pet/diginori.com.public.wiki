@@ -53,5 +53,6 @@ G20, 국회, 국립국악원예약당, 국내 아이폰 최초 출신 축하 공
 ```
 
 # ETC
-[안동을 홍보하는 세계최초 공보공연의 탄생!(경북북부권문화정보센터)](https://www.cultureline.kr/home/contents/focus/sub1_view.asp?bseq=1&mode=view&cat=&aseq=5371&page=1&sk=&sv=)
-[디지노리 국가브랜드위 - 외국인 유학생 4명에게 단 10분만에 사물놀이를 가능하게 하는 사물놀이앱](https://www.youtube.com/watch?v=lNefvvC5WZo)
+- [안동을 홍보하는 세계최초 공보공연의 탄생!(경북북부권문화정보센터)](https://www.cultureline.kr/home/contents/focus/sub1_view.asp?bseq=1&mode=view&cat=&aseq=5371&page=1&sk=&sv=)
+
+- [디지노리 국가브랜드위 - 외국인 유학생 4명에게 단 5분만에 사물놀이를 가능하게 하는 사물놀이앱 시연 영상](https://www.youtube.com/watch?v=lNefvvC5WZo)
