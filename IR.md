@@ -1,5 +1,3 @@
-<img width="555" alt="디지노리 리부트 맴버" src="https://github.com/user-attachments/assets/002a1956-5e99-468d-b6a1-8c80f1526864" />
-
 # 서비스 소개
 - [서비스_인공위성_반려동물_디지노리_v250827.pdf](https://github.com/user-attachments/files/22003990/_._._._v250827.pdf)
 
@@ -11,4 +9,7 @@
 
 # 언론 보도
 - [https://github.com/orbital-pet/diginori.com.public/wiki/Press](https://github.com/orbital-pet/diginori.com.public/wiki/Press)
+
+<img width="555" alt="디지노리 리부트 맴버" src="https://github.com/user-attachments/assets/002a1956-5e99-468d-b6a1-8c80f1526864" />
+
 
