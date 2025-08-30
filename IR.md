@@ -1,18 +1,27 @@
 # 서비스 소개
+
+## 인공위성 반려동물 ORBITAL-PET, 전연령 ESG 게임
+- 티저 : https://orbital-pet.diginori.com
 - [서비스_인공위성_반려동물_디지노리_v250827.pdf](https://github.com/user-attachments/files/22003990/_._._._v250827.pdf)
 
 > <img width="555" src="https://github.com/user-attachments/assets/ccf77616-38ba-4b65-bb97-11e542a0fce3" />
 
+## 지역 상생 프로젝트
+- 오후 4시 이후 토,일 아무도 없는 과천지식정보타운의 한 건물 당 커피숍만 10개 - 상인과 청년이 협업하는 프로그램
+- 안동과 같은 재난지역에도 청년과 지역주민들이 협업 가능한 플랫폼 구축
+- [디지노리+과천지식정보타운_활성화_제안.pdf](https://github.com/user-attachments/files/22061671/%2B._._.pdf)
 
-# 디지노리 소개
+# 디지노리+ 소개
+- 25년 개발자 대표와 데이터분석 그로스헤커팀 청년 4명의 상생, 청년 기업, 청년들에게 경력과 기회를 만드는 기업
+- https://diginori.com
 - [회사소개서_디지노리_250827.pdf](https://github.com/user-attachments/files/22004061/_._250827.pdf)
 
 # 언론 보도
 - [https://github.com/orbital-pet/diginori.com.public/wiki/Press](https://github.com/orbital-pet/diginori.com.public/wiki/Press)
 
-<img width="555" alt="디지노리 리부트 맴버" src="https://github.com/user-attachments/assets/002a1956-5e99-468d-b6a1-8c80f1526864" />
+<img height ="350" alt="디지노리 리부트 맴버" src="https://github.com/user-attachments/assets/002a1956-5e99-468d-b6a1-8c80f1526864" />
 
-<img width="555" src="https://github.com/user-attachments/assets/3296b8e0-1d9e-40a8-a7da-4deac324c167" />
+<img height ="350" src="https://github.com/user-attachments/assets/3296b8e0-1d9e-40a8-a7da-4deac324c167" />
 
 
 
