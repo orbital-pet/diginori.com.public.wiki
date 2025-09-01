@@ -2,7 +2,8 @@
 
 ## 1.인공위성 반려동물 ORBITAL-PET, 전연령 ESG 게임
 - 티저 : https://orbital-pet.diginori.com
-- [서비스_인공위성_반려동물_디지노리_v250827.pdf](https://github.com/user-attachments/files/22003990/_._._._v250827.pdf)
+- [orbital_pet 서비스 소개.pdf](https://github.com/user-attachments/files/22071252/orbital_pet.pdf)
+
 
 > <img width="555" src="https://github.com/user-attachments/assets/ccf77616-38ba-4b65-bb97-11e542a0fce3" />
 
