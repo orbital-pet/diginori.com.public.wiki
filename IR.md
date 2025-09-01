@@ -28,7 +28,7 @@
 - 지역 AI, 스마트팜등 대규모 강연 (예 - 데이터야놀자, 노안콘 + 사회적기업 점프 협력 타진 중)
 - 지역 상관 활성화등 소프트웨어 개발에 청년이 참여, 경력 및 수입 보장
 - https://diginori.com
-- [회사소개서_디지노리_250827.pdf](https://github.com/user-attachments/files/22004061/_._250827.pdf)
+- [회사소개서_디지노리.pdf](https://github.com/user-attachments/files/22071321/_.pdf)
 
 # 언론 보도
 - [https://github.com/orbital-pet/diginori.com.public/wiki/Press](https://github.com/orbital-pet/diginori.com.public/wiki/Press)
